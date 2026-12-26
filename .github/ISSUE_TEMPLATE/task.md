@@ -12,9 +12,11 @@ about: A unit of work with a clear done bar
 ## Scope
 <!-- What this work includes, and what it leaves out. -->
 **In**
+
 -
 
 **Out**
+
 -
 
 ## Acceptance criteria
