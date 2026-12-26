@@ -2,6 +2,8 @@
 
 Data card for the public interviews that Anthropic collected with Anthropic Interviewer in autumn 2026. The raw files are not in this repo; the script below downloads them from the provider.
 
+New to this data? Start with the plain [guide](GUIDE.md).
+
 Each section names its source: **[download]** is the [download page](https://www.anthropic.com/institute/your-thoughts-on-ai/download/), **[about]** is [About this study](https://www.anthropic.com/institute/your-thoughts-on-ai/about/), **[bundled]** is the `README.txt` inside the provider's zip file, **[checked]** is our own check of the files on 2026-12-26, and **[note]** is our own reading of those sources.
 
 ## Overview
